@@ -30,12 +30,11 @@ Each stage alternates between:
 2. **Butterfly Mode**
 
    * Sum branch:
-   * 
    * Difference branch:
 
 ---
 
-## Twiddle Factors
+### Twiddle Factors
 
 The implementation uses a look up table
 
@@ -52,9 +51,6 @@ After the initial fill latency, the design continuously streams FFT outputs.
 
 ---
 
-
-
----
 
 ## Running the code
 
